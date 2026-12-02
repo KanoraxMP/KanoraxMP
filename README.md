@@ -145,7 +145,7 @@ software development, networking, and cyber security.
 </td>
 </tr>
 
-<tr>
+<!-- <tr>
 <td align="center"><b>Interests</b></td>
 <td>
 
@@ -153,7 +153,7 @@ software development, networking, and cyber security.
 🌐 Network Security &nbsp;&nbsp;
 💻 Software Development
 
-</td>
+</td> -->
 </tr>
 
 </table>
