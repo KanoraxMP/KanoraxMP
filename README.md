@@ -12,16 +12,21 @@
 
 # Hi 👋, I'm Prxiestza
 
-### 🎓 Computer Science Student | 💻 Developer | 🛡️ Cyber Security Enthusiast
+<pre>
+Prxiestza@github
+-------------------------
 
-I'm a Computer Science student from Thailand who is interested in programming,  
+🎓 Computer Science Student | 💻 Developer | 🛡️ Cyber Security Enthusiast
+
+I'm a Computer Science student from Thailand who is interested in programming,
 software development, networking, and cyber security.
 
-- 🌍 Thailand
-- 🎓 Computer Science (ComSci)
-- 💻 Interested in Software Development
-- 🛡️ Interested in Cyber Security & Network Security
-- 🚀 Always learning and improving my technical skills
+🌍 Thailand
+🎓 Computer Science (ComSci)
+💻 Interested in Software Development
+🛡️ Interested in Cyber Security & Network Security
+🚀 Always learning and improving my technical skills
+</pre>
 
 <!--
 <a href="https://github.com/KanoraxMP">
