@@ -184,7 +184,7 @@ software development, networking, and cyber security.
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 GitHub Stats
 
 <p align="center">   <a href="https://github.com/KanoraxMP">     <img height="180em" src="https://github-stats-extended.vercel.app/api?username=KanoraxMP&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0891b2&icon_color=0891b2&text_color=ffffff&bg_color=1c1917" />   </a> </p>
 
