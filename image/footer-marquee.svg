@@ -1,1 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="65"
+     viewBox="0 0 900 65">
 
+  <defs>
+    <clipPath id="frame">
+      <rect width="900" height="65"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <text
+      x="900"
+      y="43"
+      fill="#a855f7"
+      font-family="Arial, sans-serif"
+      font-size="25"
+      font-weight="bold">
+      ⭐ 𝗧𝗵𝗮𝗻𝗸𝘀 𝗳𝗼𝗿 𝘃𝗶𝘀𝗶𝘁𝗶𝗻𝗴 𝗺𝘆 𝗽𝗿𝗼𝗳𝗶𝗹𝗲!
+      <animate
+        attributeName="x"
+        from="900"
+        to="-650"
+        dur="18s"
+        repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
