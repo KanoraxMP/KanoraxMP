@@ -3,12 +3,12 @@
   <img src="./image/bannerProfile.jpg" width="100%" />
 </p>
 
-<p align="left">
+<!-- <p align="left">
   <!-- <sub>pic by <a href="https://x.com/mnnnya">@mnnnya</a></sub> -->
-  <span style="font-size: 16px;">
-    Pic by <a href="https://x.com/mnnnya">@mnnnya</a>
-  </span>
-</p>
+  <!-- <span style="font-size: 16px;"> 
+   <!-- Pic by <a href="https://x.com/mnnnya">@mnnnya</a> -->
+  </span> 
+</p> 
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=240&section=header&text=Kanomwhansan&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Student&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Kanomwhansan banner"/>
