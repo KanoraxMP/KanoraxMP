@@ -1,5 +1,5 @@
 <!-- ![Preview](./image/bannerProfile.jpg) -->
-<p align="center">
+<!-- <p align="center">
   <img src="./image/bannerProfile.jpg" width="100%" />
 </p>
 
@@ -10,7 +10,15 @@
   </span>
 </p>
 
-# Hi 👋, I'm Prxiestza
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=240&section=header&text=Kanomwhansan&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Student&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Kanomwhansan banner"/>
+</div>
+
+<!-- ## Prxiestza -->
+
+<!-- **Student** -->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=a855f7&center=true&vCenter=true&width=640&lines=Hi%20%F0%9F%91%8B%2C%20I'm%20Prxiestza;AKA%20Kanomwhansan;Interested%20in%20coding%2C%20networking%2C%20and%20cybersecurity.)](https://git.io/typing-svg)
 
 <pre>
 Prxiestza@github
